@@ -1,1 +1,0 @@
-{"$message_type":"unused_extern","lint_level":"force-warn","unused_extern_names":["directories","lru","parking_lot","rodio","serde","serde_json","thiserror"]}
