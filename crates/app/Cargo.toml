@@ -1,0 +1,12 @@
+[package]
+name = "mp4cutnjoin-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+mp4cutnjoin-core = { path = "../core" }
+eframe.workspace = true
+egui.workspace = true
+rfd.workspace = true
+parking_lot.workspace = true

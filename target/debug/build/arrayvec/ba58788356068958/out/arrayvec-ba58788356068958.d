@@ -1,0 +1,11 @@
+C:\projects\mp4cutnjoin\target\debug\build\arrayvec/ba58788356068958\out\arrayvec-ba58788356068958.d: C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\lib.rs C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\arrayvec_impl.rs C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\arrayvec.rs C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\array_string.rs C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\char.rs C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\errors.rs C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\utils.rs
+
+C:\projects\mp4cutnjoin\target\debug\build\arrayvec/ba58788356068958\out\libarrayvec-ba58788356068958.rmeta: C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\lib.rs C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\arrayvec_impl.rs C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\arrayvec.rs C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\array_string.rs C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\char.rs C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\errors.rs C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\utils.rs
+
+C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\lib.rs:
+C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\arrayvec_impl.rs:
+C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\arrayvec.rs:
+C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\array_string.rs:
+C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\char.rs:
+C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\errors.rs:
+C:\Users\DELL\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\utils.rs:
