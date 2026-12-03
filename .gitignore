@@ -1,0 +1,11 @@
+# Rust build output
+/target/
+
+# IDE settings
+/.vscode/
+/.idea/
+/.vs/
+
+# OS metadata
+.DS_Store
+Thumbs.db
